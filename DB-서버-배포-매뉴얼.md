@@ -1,5 +1,3 @@
-DB 서버 배포 매뉴얼
-
 private IP만 할당된 EC2에 MySQL을 설치하고 같은 VPC 내의 다른 EC2 인스턴스와 연결하는 방법을 다룹니다.
 
 WAS가 설치된 서버 인스턴스의 이름을 backend-prod, public IP를 15.123.123.123,
