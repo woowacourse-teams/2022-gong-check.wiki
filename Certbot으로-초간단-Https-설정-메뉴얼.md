@@ -124,7 +124,6 @@ server {
 sudo ln /etc/nginx/sites-available/default /etc/nginx/sites-enabled/
 ```
 위의 명령어를 입력해 sites-available과 sites-enabled 사이에 링크를 걸어줘야 합니다.
-sites-available에 nginx의 여러 설정들을 우겨넣은 후 sites-enabled에선 원하는 설정을 뽑아서 사용할 수 있습니다.  
-실제 nginx가 실행될 때는 sites-enabled의 설정을 읽어옵니다.  
+sites-available에 nginx의 여러 설정들을 우겨넣은 후 sites-enabled에선 원하는 설정을 뽑아서 사용할 수 있습니다. 실제 nginx가 실행될 때는 sites-enabled의 설정을 읽어옵니다.  
 
 마지막으로 `sudo systemctl nginx restart` 명령어를 통해 재시작하면 https 설정이 완료됩니다!
